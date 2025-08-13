@@ -1,0 +1,13 @@
+<s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope" xmlns:a="http://www.w3.org/2005/08/addressing">
+   <s:Header>
+      <a:Action s:mustUnderstand="1">http://tempuri.org/IService/ExecuteResponse</a:Action>
+   </s:Header>
+   <s:Body>
+      <ExecuteResponse xmlns="http://tempuri.org/">
+         <ExecuteResult xmlns:b="http://schemas.datacontract.org/2004/07/Fpris.Contracts.Integration" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <b:Data><![CDATA[<GetRequest117ResponseStructure xmlns="urn:pmlp:fpris" xmlns:i="http://www.w3.org/2001/XMLSchema-instance"><PersonCodeErrorList><PersonCodeError><PersonCode>32684008400</PersonCode><ErrorCode>BL.KOP.01.06</ErrorCode><ErrorText>Personas kods 32684008400 neatbilst kontrolsummas algoritmam</ErrorText></PersonCodeError></PersonCodeErrorList></GetRequest117ResponseStructure>]]></b:Data>
+            <b:Warnings/>
+         </ExecuteResult>
+      </ExecuteResponse>
+   </s:Body>
+</s:Envelope>

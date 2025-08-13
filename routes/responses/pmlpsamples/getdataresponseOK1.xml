@@ -1,0 +1,13 @@
+<s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope" xmlns:a="http://www.w3.org/2005/08/addressing">
+   <s:Header>
+      <a:Action s:mustUnderstand="1">http://tempuri.org/IService/ExecuteResponse</a:Action>
+   </s:Header>
+   <s:Body>
+      <ExecuteResponse xmlns="http://tempuri.org/">
+         <ExecuteResult xmlns:b="http://schemas.datacontract.org/2004/07/Fpris.Contracts.Integration" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <b:Data><![CDATA[<GetRequest117ResponseStructure xmlns="urn:pmlp:fpris" xmlns:i="http://www.w3.org/2001/XMLSchema-instance"><Request117NameDataList><Request117NameData><RequestedPersonCode>32684008405</RequestedPersonCode><FirstName>MĀRA</FirstName><LastName>PARAUDZIŅA</LastName><OtherNames xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Request117NameData></Request117NameDataList><Request117CitizenshipDataList><Request117CitizenshipData><RequestedPersonCode>32684008405</RequestedPersonCode><CountryCode>LVA</CountryCode><CountryName>LATVIJAS</CountryName></Request117CitizenshipData></Request117CitizenshipDataList><Request117BirthDateAndPlaceDataList><Request117BirthDateAndPlaceData><RequestedPersonCode>32684008405</RequestedPersonCode><BirthDate>1982-12-12T00:00:00+02:00</BirthDate><BirthPlaceCountryCode>AIA</BirthPlaceCountryCode><BirthPlaceCountryName>ANGILJA</BirthPlaceCountryName><BirthPlaceFormatted>KINGS STREET 123</BirthPlaceFormatted></Request117BirthDateAndPlaceData></Request117BirthDateAndPlaceDataList></GetRequest117ResponseStructure>]]></b:Data>
+            <b:Warnings/>
+         </ExecuteResult>
+      </ExecuteResponse>
+   </s:Body>
+</s:Envelope>

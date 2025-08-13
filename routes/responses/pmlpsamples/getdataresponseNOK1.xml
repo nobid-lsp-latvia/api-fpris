@@ -1,0 +1,23 @@
+<s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope" xmlns:a="http://www.w3.org/2005/08/addressing">
+   <s:Header>
+      <a:Action s:mustUnderstand="1">http://www.w3.org/2005/08/addressing/soap/fault</a:Action>
+   </s:Header>
+   <s:Body>
+      <s:Fault>
+         <s:Code>
+            <s:Value>s:Sender</s:Value>
+         </s:Code>
+         <s:Reason>
+            <s:Text xml:lang="lv-LV">BL.INTEGRIS.DRQ.102</s:Text>
+         </s:Reason>
+         <s:Detail>
+            <BusinessFaultStructure xmlns="urn:pmlp:fpris" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+               <Code>BL.INTEGRIS.DRQ.102</Code>
+               <Message>XML datu validācijas kļūda: The 'urn:pmlp:fpris:PersonCode' element is invalid - The value '326840-08405' is invalid according to its datatype 'urn:pmlp:fpris:PersonCodeType' - The Pattern constraint failed..</Message>
+               <ErrorId i:nil="true"/>
+               <AdditionalCode i:nil="true"/>
+            </BusinessFaultStructure>
+         </s:Detail>
+      </s:Fault>
+   </s:Body>
+</s:Envelope>
